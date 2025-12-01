@@ -1,0 +1,10 @@
+scroll:
+  normal_multiplier: 1.0
+  fine_multiplier: 0.2
+  fast_multiplier: 3.0
+activator:
+  keys:
+    - alt
+  mode: fast
+system:
+  auto_start: false
